@@ -1,0 +1,8 @@
+{
+  "name": "SkillMitra",
+  "description": "A comprehensive skill-building platform offering AI-powered tools for photo editing, video generation, storytelling, and digital product creation with a beautiful Diwali theme.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
